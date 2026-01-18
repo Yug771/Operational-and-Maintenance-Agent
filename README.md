@@ -95,8 +95,8 @@ All API requests require the following headers for authentication:
 
 | Header | Value | Description |
 | :--- | :--- | :--- |
-| `username` | `aurainteract` | Verified username |
-| `pass` | `aurainteract` | Verified password |
+| `username` | `Ask yug` | Verified username |
+| `pass` | `Ask yug` | Verified password |
 
 ### Key Endpoints
 
